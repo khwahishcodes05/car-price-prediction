@@ -4,7 +4,7 @@ A Machine Learning web application that predicts the selling price of a used car
 
 ## 📌 About The Projects
 
-This project uses a trained **Learning regression model** to predict car prices.
+This project uses a trained **Linear Regression model** to predict car prices.
 The application provides two ways to get predictions:
 
 * 🔹 **Single Prediction** — Enter car details manually.
@@ -27,7 +27,7 @@ The ML model is served through a **FastAPI backend**, while **Streamlit** is use
 
 ## 🧠 Machine Learning Model
 
-The project uses Linear Regression model** for predicting car prices.
+The project uses Linear Regression model for predicting car prices.
 
 The model was trained using features related to:
 
