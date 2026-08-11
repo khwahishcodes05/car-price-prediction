@@ -146,14 +146,13 @@ The application sends the uploaded data to the FastAPI backend and returns predi
 
 ## 🖥️ Project Demo
 
-### 🔹 Single Prediction
+#Single prediction
 
-![Single Prediction](single_prediction.png)
+![Single Prediction](./single_prediction.jpg)
 
-### 🔹 Multiple Predictions
+#multiple predictions
 
-![Multiple Predictions](multi_prediction.png)
-
+![Multiple Predictions](./multi_prediction.png)
 ## 🔌 API Endpoints
 
 ### `GET /`
